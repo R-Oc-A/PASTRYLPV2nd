@@ -1,0 +1,4 @@
+*.gif
+*pycache*
+*content*
+*snapshots*
